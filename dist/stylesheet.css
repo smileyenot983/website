@@ -23,7 +23,7 @@
 :root { color-scheme: light; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body { margin: 0; background: #fff; color: #202020; font-family: Lato, Verdana, Helvetica, sans-serif; font-size: 14px; line-height: 1.5; }
+body { margin: 0; background: #fff; color: #202020; font-family: Lato, Verdana, Helvetica, sans-serif; font-size: 16px; line-height: 1.5; }
 a { color: #1772d0; text-decoration: none; }
 a:hover { color: #b65b00; }
 a:focus-visible { outline: 2px solid #1772d0; outline-offset: 4px; border-radius: 2px; }
@@ -31,7 +31,7 @@ p { margin: 0 0 12px; }
 strong { font-weight: 700; }
 h1 { margin: 0 0 24px; font-size: 32px; font-weight: 400; line-height: 1.2; text-align: center; }
 h2 { margin: 0 0 12px; font-size: 22px; font-weight: 400; line-height: 1.3; }
-h3 { margin: 0 0 4px; font-size: 14px; font-weight: 700; line-height: 1.45; }
+h3 { margin: 0 0 4px; font-size: 16px; font-weight: 700; line-height: 1.45; }
 .page { width: 100%; max-width: 800px; margin: 0 auto; padding: 46px 0 24px; }
 .intro { padding: 0 20px 26px; }
 .profile-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 7px 11px; margin-top: 22px; }
